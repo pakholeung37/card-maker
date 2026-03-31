@@ -1,0 +1,26 @@
+[project]
+name = "card-maker"
+version = "0.1.0"
+description = "File-driven card composition tool for a Chinese astronomy-themed card deck."
+readme = "docs/card-composition-system.md"
+requires-python = ">=3.9"
+dependencies = [
+  "pillow>=11.2.1",
+  "pydantic>=2.10.6",
+  "typer>=0.16.0",
+]
+
+[project.scripts]
+card-maker = "card_maker.cli:main"
+
+[dependency-groups]
+dev = [
+  "pytest>=8.3.5",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/card_maker"]

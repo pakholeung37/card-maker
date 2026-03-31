@@ -1,0 +1,10 @@
+{
+  "id": "variant-zhuque",
+  "kind": "public",
+  "layer": "variant",
+  "title": "朱雀变体",
+  "group": "zhuque",
+  "selected_image": null,
+  "prompt_file": "prompt.md",
+  "images": []
+}

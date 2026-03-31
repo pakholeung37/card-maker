@@ -1,0 +1,10 @@
+{
+  "id": "variant-qinglong",
+  "kind": "public",
+  "layer": "variant",
+  "title": "青龙变体",
+  "group": "qinglong",
+  "selected_image": null,
+  "prompt_file": "prompt.md",
+  "images": []
+}

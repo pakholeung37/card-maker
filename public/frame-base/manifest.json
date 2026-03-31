@@ -1,0 +1,10 @@
+{
+  "id": "frame-base",
+  "kind": "public",
+  "layer": "frame",
+  "title": "基础边框",
+  "group": null,
+  "selected_image": null,
+  "prompt_file": "prompt.md",
+  "images": []
+}

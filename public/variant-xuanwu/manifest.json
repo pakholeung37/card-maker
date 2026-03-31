@@ -1,0 +1,10 @@
+{
+  "id": "variant-xuanwu",
+  "kind": "public",
+  "layer": "variant",
+  "title": "玄武变体",
+  "group": "xuanwu",
+  "selected_image": null,
+  "prompt_file": "prompt.md",
+  "images": []
+}

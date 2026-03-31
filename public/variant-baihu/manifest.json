@@ -1,0 +1,10 @@
+{
+  "id": "variant-baihu",
+  "kind": "public",
+  "layer": "variant",
+  "title": "白虎变体",
+  "group": "baihu",
+  "selected_image": null,
+  "prompt_file": "prompt.md",
+  "images": []
+}
